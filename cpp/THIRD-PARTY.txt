@@ -1,0 +1,6 @@
+Third-party components of this C++ build. Their licence texts are next to this file.
+
+SDL2, SDL2_ttf, SDL2_image, SDL2_mixer (zlib licence), ENet (MIT), libogg and libtheora (BSD), Dear ImGui (MIT).
+Portions of this software are copyright (c) The FreeType Project (www.freetype.org); SDL2_ttf also contains HarfBuzz.
+
+The program itself is GPL v3 (see LICENSE); its source is the cpp/ folder of the branch cpp-port.
